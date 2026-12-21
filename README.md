@@ -95,6 +95,29 @@
 
 
 
+## Bill of Materials (BOM)
+
+### Bill of Materials (BOM)
+
+| Sl. No. | Component | Qty | Unit Price (USD) | Subtotal (USD) | Source |
+|---:|---|---:|---:|---:|---|
+| 1 | PCM2704CDB DAC | 1 | $10.99 | $10.99 | [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/PCM2704CDB/2799275) |
+| 2 | AT24C16-HLF EEPROM Memory IC | 1 | $0.16 | $0.16 | [Robu.in](https://robu.in/product/at24c16-hlf-eeprom-memory-ic/) |
+| 3 | 16-pin Female USB-C Connector | 1 | $0.34 | $0.34 | [Robu.in](https://robu.in/product/1-month-warranty-1043/) |
+| 4 | PJ-306F Headphone Jack | 1 | $0.15 | $0.15 | [Robu.in](https://robu.in/product/audio-jack-pj306-3-5mm-female-connector/) |
+| 5 | 12MHz Crystal | 1 | $0.14 | $0.14 | [Robu.in](https://robu.in/product/hc-49us-14-31818mhz-20pf-20ppm-2pin-dip-through-hole-crystal-pack-of-2/) |
+| 6 | Passives (Resistors, Capacitors) | NA | NA | $2.34 | Robu.in |
+| 7 | PCB | 5 | $2.00 | $2.00 | [JLCPCB](https://jlcpcb.com/) |
+| | **TOTAL** | | | **$16.12** | |
+
+**Shipping + Taxes ~ 10USD**
+
+
+**Total BOM Cost: $26.12 USD**
+
+
+
+
 ## License 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
