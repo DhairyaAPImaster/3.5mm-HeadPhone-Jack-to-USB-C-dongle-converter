@@ -1,9 +1,14 @@
 # 3.5mm HeadPhone Jack to USB-C dongle converter
 ### by Dhairya
 
+***ONSHAPE SOURCE LINK -> https://cad.onshape.com/documents/51630ec59c0c91bc1b9d82d7/w/685b80f3107df08ca2ec0068/e/1dd65a675d6d6809f76f06df?renderMode=0&uiState=6b29220195e37594955fb3a1***
+
+
+
 ## About the converter
 
 **This is a small dongle that can be used to actually connect wired earphones to phones since a lot of the phones thesedays dont have a headphone jack port anymore, instead they only have a USB-C port :(**
+
 
 
 ## Features
